@@ -81,7 +81,7 @@ export const SEO_CONFIG = {
   KEYWORDS: 'Vincenzo Rocca, Full Stack Developer, React, Laravel, JavaScript, PHP, Portfolio',
   AUTHOR: 'Vincenzo Rocca',
   IMAGE: '/og-image.jpg',
-  URL: 'https://vincenzorocca.dev',
+  URL: 'https://vincenzorocca.com',
 }
 
 // Application Settings
