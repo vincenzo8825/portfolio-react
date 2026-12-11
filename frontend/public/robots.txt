@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Aree private / amministrative: fuori dai motori di ricerca
+Disallow: /admin
+Disallow: /login
+
+Sitemap: https://vincenzorocca.com/sitemap.xml
